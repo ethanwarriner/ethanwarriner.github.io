@@ -20,9 +20,3 @@ I’m Ethan, a computer science student at Ontario Tech. I wanted my portfolio t
 | [Movie Catalog](https://ethanwarriner.github.io/#movie-catalog) | My team and I used React, Java, and MySQL to build a shared catalog where anyone can add and browse films. |
 | [Sentiment Analysis API](https://ethanwarriner.github.io/#sentiment-api) | I fine-tuned DistilBERT on IMDb reviews and built a FastAPI endpoint that predicts whether a review is positive or negative. |
 | [Piano Audio Transcription](https://ethanwarriner.github.io/#piano) | I used Magenta’s Onsets and Frames model to turn solo piano recordings into MIDI. My app displays the notes in time with the music. |
-
-## How the pier works
-
-The four Python-style tabs share [one HTML file](./index.html). I used JavaScript and the Canvas API to draw the waterfront in layers. As you walk, nearby lamps move past faster than the distant skyline, giving the scene depth.
-
-Use <kbd>←</kbd> and <kbd>→</kbd> to move along the pier, or press <kbd>M</kbd> to hear the waves and birds.
