@@ -1,7 +1,7 @@
 [![Ethan Warriner’s portfolio. A cat watches a train cross the bay at sunset.](./pier.jpg)](https://ethanwarriner.github.io/)
 
 <p align="center">
-  <strong><a href="https://ethanwarriner.github.io/">Walk the pier ↗</a></strong>
+  <strong><a href="https://ethanwarriner.github.io/">Walk the pier</a></strong>
   &nbsp; · &nbsp;
   <a href="https://ethanwarriner.github.io/#projects">Projects</a>
   &nbsp; · &nbsp;
